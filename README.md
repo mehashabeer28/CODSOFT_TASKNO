@@ -26,12 +26,12 @@ py task1_calculator.py
 
 ## Internship Tasks
 
-Task	  Project	               Status
-1	    Calculator	              Completed
-2	    Rock-Paper-Scissors	      Pending
-3	    Password Generator	      Pending
-4	    To-Do List	              Pending
-5	    Contact Book	            Pending
+Task	|  Project	        |       Status
+1	  |   Calculator	       |       Completed
+2	  |  Rock-Paper-Scissors |      Pending
+3	  |  Password Generator	 |     Pending
+4	  | To-Do List	         |     Pending
+5	  |  Contact Book	       |    Pending
 
 Author
 
