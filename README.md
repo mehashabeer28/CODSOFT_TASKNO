@@ -37,7 +37,7 @@ A Simple command-line Rock Paper Scissors game developed using Python, where the
 * Invalid input handling
 * Play again option to replay the game
 
-###technologies used
+### technologies used
 
 * Python 3.14.6
 * Visual Studio code
