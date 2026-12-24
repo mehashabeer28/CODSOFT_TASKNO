@@ -24,6 +24,29 @@ A simple command-line calculator developed using Python.
 
 py task1_calculator.py
 
+## Task 2: Rock paper scissors
+
+A Simple command-line Rock Paper Scissors game developed using Python, where the user plays against the computer.
+
+### Features
+
+* User can choose Rock, Paper or Scissors
+* Computer randomly selects its choice
+* Determine the winner based on the game rules
+* Tie detection
+* Invalid input handling
+* Play again option to replay the game
+
+###technologies used
+
+* Python 3.14.6
+* Visual Studio code
+
+### How to Run
+
+py task2_Rock_Paper_Scissors
+
+
 ## Internship Tasks
 
 #### Task 1:Calculator-completed
