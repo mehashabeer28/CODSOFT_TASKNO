@@ -27,7 +27,7 @@ py task1_calculator.py
 ## Internship Tasks
 
 #### Task 1:Calculator-completed
-#### Task 2:Rock paper scissors-Pending
+#### Task 2:Rock paper scissors-completed
 #### Task 3:Password Generator-Pending
 #### Task 4:To Do List-Pending
 #### Task 5:Contact Book-Pending
